@@ -1,29 +1,39 @@
-# 🎬 Trình Tải Video - Đa Nền Tảng - MrBem.Shop
+# 🎬 TikTok Content Studio - Professional Analytics & Downloader
 
 ## 📖 Giới thiệu
 
-Ứng dụng tải video chuyên nghiệp hỗ trợ 4 nền tảng lớn với **độ phân giải gốc** và **không watermark**.
+Bộ công cụ TikTok chuyên nghiệp với analytics engine và multi-platform downloader. Tích hợp tính năng phân tích video theo chuẩn VidIQ/Social Blade và tải video chất lượng cao từ 4 nền tảng lớn.
 
-## ✨ Tính năng
+## ✨ Tính năng chính
 
-### 🎯 Hỗ trợ 4 nền tảng:
+### 📊 **Professional Analytics Engine**
+- ✅ **Performance Scoring** - VidIQ/TubeBuddy style analysis
+- ✅ **SEO Analysis** - Title, hashtag optimization
+- ✅ **Engagement Metrics** - Advanced ratios & quality assessment
+- ✅ **Competitor Analysis** - Social Blade style benchmarking
+- ✅ **Growth Prediction** - AI-powered growth potential
+- ✅ **Real-time Dashboard** - Professional UI with charts
+
+### 🎯 **Multi-Platform Downloader**
 - ✅ **TikTok** - 1920p HD, không logo
 - ✅ **Douyin (抖音)** - Chất lượng gốc
 - ✅ **Facebook Reels** - Chất lượng gốc  
 - ✅ **Instagram Reels** - Chất lượng tốt nhất
+- ✅ **Batch Download** - Tải nhiều video cùng lúc
 
-### 🎨 Giao diện:
-- ✅ Thiết kế chuyên nghiệp với màu xanh dương (Vanta.net style)
-- ✅ DPI aware - sắc nét trên màn hình HD/4K
-- ✅ Responsive với scrollbar
-- ✅ Kích thước tối ưu: 50% chiều rộng, 100% chiều cao màn hình
+### 🎨 **Professional Interface**
+- ✅ **9-Page Navigation** - Complete content studio
+- ✅ **Space Blue Theme** - Modern professional design
+- ✅ **DPI Aware** - Sắc nét trên màn hình HD/4K
+- ✅ **Scrollable Layout** - Responsive design
+- ✅ **Component System** - Cards, buttons, forms
 
-### ⚙️ Chức năng:
-- ✅ Tải video độ phân giải gốc (powered by yt-dlp)
-- ✅ Đặt tên file tùy chỉnh
-- ✅ Xử lý trùng tên tự động (Lần 2, Lần 3...)
-- ✅ Cài đặt cookies cho Douyin & Instagram
-- ✅ Nhật ký hoạt động chi tiết
+### 🛠️ **Content Creation Tools**
+- ✅ **Video Analytics** - Comprehensive performance analysis
+- ✅ **Hashtag Optimizer** - SEO & trending analysis
+- ✅ **Idea Generator** - Content inspiration
+- ✅ **Trend Scraper** - Market research tools
+- ✅ **TTS & Speech Recognition** - Voice features
 
 ## 🚀 Hướng dẫn sử dụng
 
@@ -38,7 +48,7 @@
 pip install -r requirements.txt
 
 # Chạy ứng dụng
-python tiktok_downloader_gui.py
+python main.py
 ```
 
 ## 🍪 Cài đặt Cookies (cho Douyin & Instagram)
