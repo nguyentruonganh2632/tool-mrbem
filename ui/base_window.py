@@ -2,7 +2,7 @@ import tkinter as tk
 from config.settings import AppSettings
 from ui.components import ScrollableContainer
 from ui.pages import (
-    HomePage, DownloaderPage, SpeechPage, TTSPage, TrendPage,
+    HomePage, DownloaderPage, SubtitlePage, SpeechPage, TTSPage, TrendPage,
     IdeaPage, ContentPage, HashtagPage, AnalyticsPage
 )
 
@@ -110,6 +110,7 @@ class MainWindow:
         self.menu_items = [
             ("🏠", "Trang Chủ", "home"),
             ("📥", "Tải Video", "downloader"),
+            ("📝", "Tách Subtitle", "subtitle"),
             ("🎤", "Giọng→Text", "speech"),
             ("🔊", "Text→Giọng", "tts"),
             ("🔥", "Xu Hướng", "trend"),
@@ -230,6 +231,7 @@ class MainWindow:
         page_map = {
             "home": HomePage,
             "downloader": DownloaderPage,
+            "subtitle": SubtitlePage,
             "speech": SpeechPage,
             "tts": TTSPage,
             "trend": TrendPage,
@@ -242,3 +244,7 @@ class MainWindow:
         PageClass = page_map.get(page_id)
         if PageClass:
             self.current_page = PageClass(self.content_area, self.settings)
+            
+            # Pack if it's a Frame-based page
+            if hasattr(self.current_page, 'pack'):
+                self.current_page.pack(fill=tk.BOTH, expand=True)
