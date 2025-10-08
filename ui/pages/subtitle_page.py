@@ -132,7 +132,7 @@ class SubtitlePage(tk.Frame):
         
         tk.Label(
             notice_frame,
-            text="🍪 Tip: Login TikTok trên Chrome để tách subtitle tốt hơn. Xem COOKIES_GUIDE.md",
+            text="🍪 Lưu Ý: Đăng nhập TikTok trên Chrome để tách subtitle tốt hơn.",
             font=(self.settings.FONT_FAMILY, self.settings.FONT_SIZE_SMALL),
             bg="#1E4D76",
             fg="#FFFFFF",
@@ -154,7 +154,7 @@ class SubtitlePage(tk.Frame):
             bd=2
         )
         self.url_entry.pack(side=tk.LEFT, fill=tk.X, expand=True, ipady=10, padx=(0, 10))
-        self.url_entry.insert(0, "Paste TikTok video URL...")
+        self.url_entry.insert(0, " Paste TikTok video URL...")
         self.url_entry.bind('<FocusIn>', self._on_entry_focus_in)
         self.url_entry.bind('<FocusOut>', self._on_entry_focus_out)
         
@@ -184,7 +184,7 @@ class SubtitlePage(tk.Frame):
         
         RoundedButton(
             lang_frame,
-            text="🇻🇳 Tiếng Việt",
+            text="Tiếng Việt",
             command=lambda: self.select_language("vie-VN"),
             bg="#E91E63",
             settings=self.settings,
@@ -193,7 +193,7 @@ class SubtitlePage(tk.Frame):
         
         RoundedButton(
             lang_frame,
-            text="🇺🇸 Tiếng Anh", 
+            text="Tiếng Anh", 
             command=lambda: self.select_language("eng-US"),
             bg="#2196F3",
             settings=self.settings,

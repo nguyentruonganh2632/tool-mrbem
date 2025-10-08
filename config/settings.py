@@ -26,11 +26,12 @@ class AppSettings:
     CARD_BG = "#1A3A52"           # Xanh card sáng hơn (tăng độ sáng)
     FG_COLOR = "#FFFFFF"          # Chữ trắng tinh
     ACCENT_COLOR = "#3399FF"      # Xanh dương sáng - màu nhấn
+    PRIMARY_BLUE = "#007bff"      # Xanh primary bootstrap
     SECONDARY_ACCENT = "#00BCD4"  # Xanh ngọc - màu nhấn phụ
-    BUTTON_COLOR = "#3399FF"      # Màu nút chính
-    SUCCESS_COLOR = "#00E676"     # Xanh lá neon
-    ERROR_COLOR = "#FF5252"       # Đỏ sáng
-    WARNING_COLOR = "#FFD740"     # Vàng neon
+    BUTTON_COLOR = "#007bff"      # Màu nút chính
+    SUCCESS_COLOR = "#28a745"     # Xanh lá success
+    ERROR_COLOR = "#dc3545"       # Đỏ error
+    WARNING_COLOR = "#ffc107"     # Vàng warning
     BUTTON_HOVER = "#2A7FCC"      # Màu hover button
     BORDER_COLOR = "#2E5984"      # Viền xanh sáng hơn (tăng contrast)
     TEXT_MUTED = "#CFD8DC"        # Text phụ sáng hơn để dễ đọc

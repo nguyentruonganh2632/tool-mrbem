@@ -266,9 +266,9 @@ class DownloaderPage:
         self.info_text.pack(fill=tk.BOTH, expand=True, padx=20, pady=(0, 15))
         
         # Welcome
-        self.info_text.insert("1.0", """═══════════════════════════════════════════
-║   TRÌNH TẢI VIDEO ĐA NỀN TẢNG - MrBem   ║
-═══════════════════════════════════════════
+        self.info_text.insert("1.0", """═════════════════════════════════════════
+   TRÌNH TẢI VIDEO ĐA NỀN TẢNG - MrBem   
+═════════════════════════════════════════
 
 ✨ Hỗ trợ: TikTok, Instagram, Facebook, Douyin, YouTube
 
@@ -278,7 +278,7 @@ class DownloaderPage:
 3. Click Tải Xuống
 
 💾 Video lưu tại thư mục: Video đã tải xuống
-═══════════════════════════════════════════
+═════════════════════════════════════════
 """)
     
     def paste_url(self):
